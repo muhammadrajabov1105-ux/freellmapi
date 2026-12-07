@@ -1,0 +1,1 @@
+python road_salt_impact.py --rate 20 --applications 30 --soil clay --plant maple --years 5
